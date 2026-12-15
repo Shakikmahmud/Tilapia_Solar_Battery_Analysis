@@ -1,0 +1,17 @@
+assumption,design_timing,design_objective,unserved_aeration_pct,oxygen_tail_mg_h_l,threshold_event_pct,incremental_tail_mg_h_l,full_supply_tail_mg_h_l
+Aerator gain 20% lower,After low solar,Electrical reliability,8.6831,0.3736,8.8542,0.3705,0.0031
+Aerator gain 20% lower,After low solar,Oxygen tail risk,8.6831,0.3736,8.8542,0.3705,0.0031
+Aerator gain 20% lower,Random dates,Electrical reliability,8.6831,0.3736,8.8542,0.3705,0.0031
+Aerator gain 20% lower,Random dates,Oxygen tail risk,8.6831,0.3736,8.8542,0.3705,0.0031
+Climatological photosynthesis,After low solar,Electrical reliability,8.6831,0.0006,0.1302,0.0006,0.0
+Climatological photosynthesis,After low solar,Oxygen tail risk,8.6831,0.0006,0.1302,0.0006,0.0
+Climatological photosynthesis,Random dates,Electrical reliability,8.6831,0.0006,0.1302,0.0006,0.0
+Climatological photosynthesis,Random dates,Oxygen tail risk,8.6831,0.0006,0.1302,0.0006,0.0
+Reference pond,After low solar,Electrical reliability,8.6831,0.0746,1.8229,0.0746,0.0
+Reference pond,After low solar,Oxygen tail risk,8.6831,0.0746,1.8229,0.0746,0.0
+Reference pond,Random dates,Electrical reliability,8.6831,0.0746,1.8229,0.0746,0.0
+Reference pond,Random dates,Oxygen tail risk,8.6831,0.0746,1.8229,0.0746,0.0
+Respiration 20% higher,After low solar,Electrical reliability,8.6831,9.6237,100.0,2.1074,8.5263
+Respiration 20% higher,After low solar,Oxygen tail risk,8.6831,9.6237,100.0,2.1074,8.5263
+Respiration 20% higher,Random dates,Electrical reliability,8.6831,9.6237,100.0,2.1074,8.5263
+Respiration 20% higher,Random dates,Oxygen tail risk,8.6831,9.6237,100.0,2.1074,8.5263

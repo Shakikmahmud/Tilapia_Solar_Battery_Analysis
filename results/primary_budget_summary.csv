@@ -1,0 +1,9 @@
+budget_usd_y,design_timing,design_objective,pv_kwp,battery_kwh,reference_cost_usd_y,replay_timing,unserved_aeration_pct,oxygen_tail_mg_h_l,threshold_event_pct,incremental_tail_mg_h_l,full_supply_tail_mg_h_l
+500,After low solar,Electrical reliability,1.5,5,491.5843,After low solar,8.6831,0.0746,1.8229,0.0746,0.0
+500,After low solar,Electrical reliability,1.5,5,491.5843,Random dates,4.4036,0.0371,1.0417,0.0371,0.0
+500,After low solar,Oxygen tail risk,1.5,5,491.5843,After low solar,8.6831,0.0746,1.8229,0.0746,0.0
+500,After low solar,Oxygen tail risk,1.5,5,491.5843,Random dates,4.4036,0.0371,1.0417,0.0371,0.0
+500,Random dates,Electrical reliability,1.5,5,491.5843,After low solar,8.6831,0.0746,1.8229,0.0746,0.0
+500,Random dates,Electrical reliability,1.5,5,491.5843,Random dates,4.4036,0.0371,1.0417,0.0371,0.0
+500,Random dates,Oxygen tail risk,1.5,5,491.5843,After low solar,8.6831,0.0746,1.8229,0.0746,0.0
+500,Random dates,Oxygen tail risk,1.5,5,491.5843,Random dates,4.4036,0.0371,1.0417,0.0371,0.0

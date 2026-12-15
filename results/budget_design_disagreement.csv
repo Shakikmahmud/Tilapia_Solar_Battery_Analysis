@@ -1,0 +1,13 @@
+budget_usd_y,design_timing,electrical_pv_kwp,electrical_battery_kwh,oxygen_pv_kwp,oxygen_battery_kwh,different_equipment
+400,Random dates,0.5,2,0.5,2,False
+400,After low solar,0.5,2,0.5,2,False
+450,Random dates,1.0,4,1.0,4,False
+450,After low solar,1.0,4,1.0,4,False
+500,Random dates,1.5,5,1.5,5,False
+500,After low solar,1.5,5,1.5,5,False
+550,Random dates,1.5,6,2.0,5,True
+550,After low solar,1.5,6,1.0,7,True
+600,Random dates,2.0,7,2.0,7,False
+600,After low solar,2.0,7,1.5,8,True
+650,Random dates,2.0,8,2.0,8,False
+650,After low solar,2.0,8,2.0,8,False

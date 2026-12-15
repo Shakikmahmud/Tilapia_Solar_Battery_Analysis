@@ -1,0 +1,25 @@
+budget_usd_y,design_timing,replay_timing,oxygen_minus_electrical_unserved_aeration_pct_mean,oxygen_minus_electrical_unserved_aeration_pct_min,oxygen_minus_electrical_unserved_aeration_pct_max,oxygen_minus_electrical_oxygen_tail_mg_h_l_mean,oxygen_minus_electrical_oxygen_tail_mg_h_l_min,oxygen_minus_electrical_oxygen_tail_mg_h_l_max,oxygen_minus_electrical_threshold_event_pct_mean,oxygen_minus_electrical_threshold_event_pct_min,oxygen_minus_electrical_threshold_event_pct_max,oxygen_minus_electrical_incremental_tail_mg_h_l_mean,oxygen_minus_electrical_incremental_tail_mg_h_l_min,oxygen_minus_electrical_incremental_tail_mg_h_l_max,oxygen_minus_electrical_full_supply_tail_mg_h_l_mean,oxygen_minus_electrical_full_supply_tail_mg_h_l_min,oxygen_minus_electrical_full_supply_tail_mg_h_l_max
+400,After low solar,After low solar,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+400,After low solar,Random dates,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+400,Random dates,After low solar,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+400,Random dates,Random dates,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+450,After low solar,After low solar,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+450,After low solar,Random dates,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+450,Random dates,After low solar,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+450,Random dates,Random dates,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+500,After low solar,After low solar,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+500,After low solar,Random dates,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+500,Random dates,After low solar,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+500,Random dates,Random dates,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+550,After low solar,After low solar,5.652905159825441,3.29678381130955,7.008135618243917,0.06751260754656216,0.00024155194271624492,0.14425227712154798,2.0833333333333335,0.5208333333333333,3.125,0.06751260754656216,0.00024155194271624492,0.14425227712154798,0.0,0.0,0.0
+550,After low solar,Random dates,2.137447807844623,1.3986160865732535,3.667284895992259,0.012806431709537361,0.0015997232992627022,0.024690015988922395,0.7812499999999999,-0.5208333333333335,2.083333333333333,0.012806431709537361,0.0015997232992627022,0.024690015988922395,0.0,0.0,0.0
+550,Random dates,After low solar,1.3542624334018847,0.5842603659829564,2.2022588493142425,0.009452709462124903,-0.005159097440789276,0.04218515981103842,-0.9114583333333334,-2.0833333333333335,0.0,0.009452709462124903,-0.005159097440789276,0.04218515981103842,0.0,0.0,0.0
+550,Random dates,Random dates,1.0695373176485101,0.42052091795452595,2.3856091616642368,0.00344050724154205,0.0,0.01079422913355869,0.13020833333333331,0.0,0.5208333333333333,0.00344050724154205,0.0,0.01079422913355869,0.0,0.0,0.0
+600,After low solar,After low solar,0.3987803292000989,-0.1732608202024125,0.673871167325641,-0.002356180514247555,-0.010317645820917262,0.000892923763927041,0.13020833333333331,0.0,0.5208333333333333,-0.002356180514247555,-0.010317645820917262,0.000892923763927041,0.0,0.0,0.0
+600,After low solar,Random dates,0.11734299186147246,-3.7646637928940006e-17,0.233039599408989,-0.0006413141663758983,-0.010031287499999984,0.007466030834496391,0.13020833333333331,0.0,0.5208333333333333,-0.0006413141663758983,-0.010031287499999984,0.007466030834496391,0.0,0.0,0.0
+600,Random dates,After low solar,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+600,Random dates,Random dates,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+650,After low solar,After low solar,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+650,After low solar,Random dates,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+650,Random dates,After low solar,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+650,Random dates,Random dates,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

@@ -1,0 +1,97 @@
+budget_usd_y,design_timing,replay_timing,weather_year,oxygen_minus_electrical_unserved_aeration_pct,oxygen_minus_electrical_oxygen_tail_mg_h_l,oxygen_minus_electrical_threshold_event_pct,oxygen_minus_electrical_incremental_tail_mg_h_l,oxygen_minus_electrical_full_supply_tail_mg_h_l
+400,Random dates,Random dates,2020,0.0,0.0,0.0,0.0,0.0
+400,Random dates,After low solar,2020,0.0,0.0,0.0,0.0,0.0
+400,Random dates,Random dates,2021,0.0,0.0,0.0,0.0,0.0
+400,Random dates,After low solar,2021,0.0,0.0,0.0,0.0,0.0
+400,Random dates,Random dates,2022,0.0,0.0,0.0,0.0,0.0
+400,Random dates,After low solar,2022,0.0,0.0,0.0,0.0,0.0
+400,Random dates,Random dates,2025,0.0,0.0,0.0,0.0,0.0
+400,Random dates,After low solar,2025,0.0,0.0,0.0,0.0,0.0
+400,After low solar,Random dates,2020,0.0,0.0,0.0,0.0,0.0
+400,After low solar,After low solar,2020,0.0,0.0,0.0,0.0,0.0
+400,After low solar,Random dates,2021,0.0,0.0,0.0,0.0,0.0
+400,After low solar,After low solar,2021,0.0,0.0,0.0,0.0,0.0
+400,After low solar,Random dates,2022,0.0,0.0,0.0,0.0,0.0
+400,After low solar,After low solar,2022,0.0,0.0,0.0,0.0,0.0
+400,After low solar,Random dates,2025,0.0,0.0,0.0,0.0,0.0
+400,After low solar,After low solar,2025,0.0,0.0,0.0,0.0,0.0
+450,Random dates,Random dates,2020,0.0,0.0,0.0,0.0,0.0
+450,Random dates,After low solar,2020,0.0,0.0,0.0,0.0,0.0
+450,Random dates,Random dates,2021,0.0,0.0,0.0,0.0,0.0
+450,Random dates,After low solar,2021,0.0,0.0,0.0,0.0,0.0
+450,Random dates,Random dates,2022,0.0,0.0,0.0,0.0,0.0
+450,Random dates,After low solar,2022,0.0,0.0,0.0,0.0,0.0
+450,Random dates,Random dates,2025,0.0,0.0,0.0,0.0,0.0
+450,Random dates,After low solar,2025,0.0,0.0,0.0,0.0,0.0
+450,After low solar,Random dates,2020,0.0,0.0,0.0,0.0,0.0
+450,After low solar,After low solar,2020,0.0,0.0,0.0,0.0,0.0
+450,After low solar,Random dates,2021,0.0,0.0,0.0,0.0,0.0
+450,After low solar,After low solar,2021,0.0,0.0,0.0,0.0,0.0
+450,After low solar,Random dates,2022,0.0,0.0,0.0,0.0,0.0
+450,After low solar,After low solar,2022,0.0,0.0,0.0,0.0,0.0
+450,After low solar,Random dates,2025,0.0,0.0,0.0,0.0,0.0
+450,After low solar,After low solar,2025,0.0,0.0,0.0,0.0,0.0
+500,Random dates,Random dates,2020,0.0,0.0,0.0,0.0,0.0
+500,Random dates,After low solar,2020,0.0,0.0,0.0,0.0,0.0
+500,Random dates,Random dates,2021,0.0,0.0,0.0,0.0,0.0
+500,Random dates,After low solar,2021,0.0,0.0,0.0,0.0,0.0
+500,Random dates,Random dates,2022,0.0,0.0,0.0,0.0,0.0
+500,Random dates,After low solar,2022,0.0,0.0,0.0,0.0,0.0
+500,Random dates,Random dates,2025,0.0,0.0,0.0,0.0,0.0
+500,Random dates,After low solar,2025,0.0,0.0,0.0,0.0,0.0
+500,After low solar,Random dates,2020,0.0,0.0,0.0,0.0,0.0
+500,After low solar,After low solar,2020,0.0,0.0,0.0,0.0,0.0
+500,After low solar,Random dates,2021,0.0,0.0,0.0,0.0,0.0
+500,After low solar,After low solar,2021,0.0,0.0,0.0,0.0,0.0
+500,After low solar,Random dates,2022,0.0,0.0,0.0,0.0,0.0
+500,After low solar,After low solar,2022,0.0,0.0,0.0,0.0,0.0
+500,After low solar,Random dates,2025,0.0,0.0,0.0,0.0,0.0
+500,After low solar,After low solar,2025,0.0,0.0,0.0,0.0,0.0
+550,Random dates,Random dates,2020,2.3856091616642368,0.0012823748869248324,0.5208333333333333,0.0012823748869248324,0.0
+550,Random dates,After low solar,2020,1.5489645413237927,-0.005159097440789276,-1.5625,-0.005159097440789276,0.0
+550,Random dates,Random dates,2021,0.8225890737828383,0.0,0.0,0.0,0.0
+550,Random dates,After low solar,2021,2.2022588493142425,-0.0033718745232952374,0.0,-0.0033718745232952374,0.0
+550,Random dates,Random dates,2022,0.42052091795452595,0.0016854249456846777,0.0,0.0016854249456846777,0.0
+550,Random dates,After low solar,2022,1.081565976986547,0.004156650001545709,0.0,0.004156650001545709,0.0
+550,Random dates,Random dates,2025,0.649430117192439,0.01079422913355869,0.0,0.01079422913355869,0.0
+550,Random dates,After low solar,2025,0.5842603659829564,0.04218515981103842,-2.0833333333333335,0.04218515981103842,0.0
+550,After low solar,Random dates,2020,3.667284895992259,0.020807449470703756,2.083333333333333,0.020807449470703756,0.0
+550,After low solar,After low solar,2020,5.416667250546919,0.09537175862381816,3.125,0.09537175862381816,0.0
+550,After low solar,Random dates,2021,1.6697937822323912,0.004128538079260594,0.5208333333333333,0.004128538079260594,0.0
+550,After low solar,After low solar,2021,7.008135618243917,0.030184842498166227,1.5625000000000004,0.030184842498166227,0.0
+550,After low solar,Random dates,2022,1.3986160865732535,0.024690015988922395,-0.5208333333333335,0.024690015988922395,0.0
+550,After low solar,After low solar,2022,3.29678381130955,0.00024155194271624492,0.5208333333333333,0.00024155194271624492,0.0
+550,After low solar,Random dates,2025,1.8140964665805885,0.0015997232992627022,1.0416666666666667,0.0015997232992627022,0.0
+550,After low solar,After low solar,2025,6.890033959201381,0.14425227712154798,3.125,0.14425227712154798,0.0
+600,Random dates,Random dates,2020,0.0,0.0,0.0,0.0,0.0
+600,Random dates,After low solar,2020,0.0,0.0,0.0,0.0,0.0
+600,Random dates,Random dates,2021,0.0,0.0,0.0,0.0,0.0
+600,Random dates,After low solar,2021,0.0,0.0,0.0,0.0,0.0
+600,Random dates,Random dates,2022,0.0,0.0,0.0,0.0,0.0
+600,Random dates,After low solar,2022,0.0,0.0,0.0,0.0,0.0
+600,Random dates,Random dates,2025,0.0,0.0,0.0,0.0,0.0
+600,Random dates,After low solar,2025,0.0,0.0,0.0,0.0,0.0
+600,After low solar,Random dates,2020,-3.7646637928940006e-17,0.0,0.0,0.0,0.0
+600,After low solar,After low solar,2020,0.6379531154840781,0.0,0.0,0.0,0.0
+600,After low solar,Random dates,2021,0.011534832648616891,0.0,0.0,0.0,0.0
+600,After low solar,After low solar,2021,0.4565578541930892,0.000892923763927041,0.5208333333333333,0.000892923763927041,0.0
+600,After low solar,Random dates,2022,0.233039599408989,0.007466030834496391,0.5208333333333333,0.007466030834496391,0.0
+600,After low solar,After low solar,2022,-0.1732608202024125,0.0,0.0,0.0,0.0
+600,After low solar,Random dates,2025,0.22479753538828395,-0.010031287499999984,0.0,-0.010031287499999984,0.0
+600,After low solar,After low solar,2025,0.673871167325641,-0.010317645820917262,0.0,-0.010317645820917262,0.0
+650,Random dates,Random dates,2020,0.0,0.0,0.0,0.0,0.0
+650,Random dates,After low solar,2020,0.0,0.0,0.0,0.0,0.0
+650,Random dates,Random dates,2021,0.0,0.0,0.0,0.0,0.0
+650,Random dates,After low solar,2021,0.0,0.0,0.0,0.0,0.0
+650,Random dates,Random dates,2022,0.0,0.0,0.0,0.0,0.0
+650,Random dates,After low solar,2022,0.0,0.0,0.0,0.0,0.0
+650,Random dates,Random dates,2025,0.0,0.0,0.0,0.0,0.0
+650,Random dates,After low solar,2025,0.0,0.0,0.0,0.0,0.0
+650,After low solar,Random dates,2020,0.0,0.0,0.0,0.0,0.0
+650,After low solar,After low solar,2020,0.0,0.0,0.0,0.0,0.0
+650,After low solar,Random dates,2021,0.0,0.0,0.0,0.0,0.0
+650,After low solar,After low solar,2021,0.0,0.0,0.0,0.0,0.0
+650,After low solar,Random dates,2022,0.0,0.0,0.0,0.0,0.0
+650,After low solar,After low solar,2022,0.0,0.0,0.0,0.0,0.0
+650,After low solar,Random dates,2025,0.0,0.0,0.0,0.0,0.0
+650,After low solar,After low solar,2025,0.0,0.0,0.0,0.0,0.0
